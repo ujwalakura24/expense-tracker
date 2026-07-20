@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Expense Tracker</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+        <header>
+            <h2>EXPENSIFY - Expense Tracker</h2>
+		</header>
+		<div class="parent">
+            <div>
+                <h4>YOUR BALANCE</h4>
+				<p id="balance">$0.00</p>
+			</div>
+			<div class="income-expense">
+                <div>
+                    <h6>INCOME</h6>
+					<p id="credit">$0.00</p>
+				</div>
+				<div>
+                    <h6>EXPENSE</h6>
+					<p id="withdraw">$0.00</p>
+				</div>
+			</div>
+			<h4>HISTORY</h4>
+			<div >
+                <ul id="display"></ul>
+			</div>
+            
+			<h4>ADD NEW TRANSACTION</h4>
+			<form>
+                <div>
+                    <label for="text">Name</label>
+					<input
+                    type="text"
+                    id="name-text"
+                    placeholder="Enter name of the transaction"
+					/>
+				</div>
+				<div>
+                    <label for="amount">Amount</label>
+					<input type="number" id="amount-text" placeholder="Enter amount" />
+				</div>
+				<button id="addTransaction">Add transaction</button>
+			</form>
+		</div>
+        <script src="tracker.js"></script>
+	</body>
+</html>
